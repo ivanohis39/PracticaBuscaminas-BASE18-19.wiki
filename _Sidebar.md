@@ -1,1 +1,0 @@
-![my little pony](https://www.google.es/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiirtbVoLHeAhVDVywKHQZEDUQQjRx6BAgBEAU&url=https%3A%2F%2Fes.kisspng.com%2Fpng-microsoft-minesweeper-minesweeper-free-naval-mine-4672538%2F&psig=AOvVaw2D3EJPBM3frN7nJkDjtMj7&ust=1541095054551111)

@@ -1,0 +1,1 @@
+![minasAdjuntas](https://github.com/ivanohis39/PracticaBuscaminas-BASE18-19/blob/master/Calculo%20de%20minas%20adjuntas.PNG?raw=true)
